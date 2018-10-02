@@ -20,4 +20,10 @@ Kushal(223),Nandeesh(238),Prateek(249),Shreyas(265)
 |what result is expected for the user?|  |
 |what use is expected for users?|  |
 
+
 Following was the information obtained through basic research and customer interaction
+|Observation and from Lit. Survey|Requirements|
+|--------------------------------|------------|
+|Based on the weight of other Bugbot and the weight that a user can easily carry| The Bugbot total weight should not exceed 600 gms |
+|Based on the cost of competing products in the market|  •	Based on the cost of competing products in the market	Cost of the Bugbot should lie within the range of Rs 3000 to Rs 5000.|
+|Based on the other Bugbot this Bugbot should contain a small camera|
