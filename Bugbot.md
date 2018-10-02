@@ -7,8 +7,8 @@ Kushal(223),Nandeesh(238),Prateek(249),Shreyas(265)
 
 |Questions such as | This questions helps the designers to|
 |--------------------|--------------------------------------|
-|* how will the bugbot be used|                               |
-* |how much can it cost|                                      |
-* |what does active means|                                     |
-* |what other features are expected| |
-* |what's the maximum weight that a bugbot cab be| |
+|*  how will the bugbot be used|                               |
+|* how much can it cost|                                      |
+|* what does active means|                                     |
+|* what other features are expected| |
+|* what's the maximum weight that a bugbot cab be| |
