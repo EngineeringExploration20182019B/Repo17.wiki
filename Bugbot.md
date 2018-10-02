@@ -7,7 +7,7 @@ through which they can show audience the basic features of various insects (Bug 
 ## Designers
 Kushal(223),Nandeesh(238),Prateek(249),Shreyas(265)
 
-|**Questions such as **| This questions helps the designers to|
+|Questions such as | This questions helps the designers to|
 |--------------------|--------------------------------------|
 |how will the Bugbot be used|                               |
 |how much can it cost|                                      |
@@ -20,4 +20,4 @@ Kushal(223),Nandeesh(238),Prateek(249),Shreyas(265)
 |what result is expected for the user?|  |
 |what use is expected for users?|  |
 
-
+Following was the information obtained through basic research and customer interaction
