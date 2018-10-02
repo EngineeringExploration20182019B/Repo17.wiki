@@ -28,4 +28,6 @@ Following was the information obtained through basic research and customer inter
 |--------------------------------|------------|
 |Based on the weight of other Bugbot and the weight that a user can easily carry| The Bugbot total weight should not exceed 600 gms |
 |Based on the cost of competing products in the market|	Based on the cost of competing products in the market	Cost of the Bugbot should lie within the range of Rs 3000 to Rs 5000.|
-|Based on the other Bugbot this Bugbot should contain a small camera|
+|Based on the other Bugbot this Bugbot should contain a small camera|The camera should have good clarity.|
+|Based on the other BugBot this should have LED light|Light Should give indication.|
+|Based on the other Bugbot this should have high range of remote control capacity|The range of the device should be at least 10 meters|
