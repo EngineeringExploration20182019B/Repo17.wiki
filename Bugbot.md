@@ -11,3 +11,4 @@ Kushal(223),Nandeesh(238),Prateek(249),Shreyas(265)
 |how much can it cost|                                      |
 |what does active means|                                     |
 |what other features are expected| |
+|what's the maximum weight that a bugbot cab be| |
