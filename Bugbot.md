@@ -5,4 +5,6 @@ through which they can show audience the basic features of various insects (Bug 
 ## Designers
 Kushal(223),Nandeesh(238),Prateek(249),Shreyas(265)
 
-|##Questions such as | This questions helps the designers to|
+|Questions such as | This questions helps the designers to|
+|--------------------|--------------------------------------|
+|how will the bugbot be used|-------------------------------|
