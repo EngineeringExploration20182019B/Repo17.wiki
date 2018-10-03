@@ -41,5 +41,5 @@ Following was the information obtained through basic research and customer inter
 
   Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-|Goals| |Safety| |Cost efficient| |User friendly| |Score|
-|-----| |------| |--------------| |-------------| |-----|
+|Goals | Safety| Cost efficient | User friendly | Score|
+|------|-------|----------------|---------------|------|
