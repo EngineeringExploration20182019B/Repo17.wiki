@@ -44,7 +44,13 @@ Following was the information obtained through basic research and customer inter
 |Goals | Safety| Cost efficient | User friendly | Score|
 |------|-------|----------------|---------------|------|
 |safety|---| 0 | 1| 1 |
-|------|
 |cost effective| 0 | --- | 1 | 1 |
-|--------------|
 |user friendly| 1 | 1 | --- | 2 |
+
+ Rank the objectives in order of decreasing value of importance and the list is
+   1. Bugbot must be made safe. 
+   2. Bugbot should be easy to use. 
+   3. Bugbot should be easy to carry.   
+
+|###Problem definition version 1.1
+Design a gesture controlled Bugbot which is portable and user friendly. Cost of the toy should lie within the range of Rs 3000 to Rs 5000.The Bugbot total weight should not exceed 600 gms.|
