@@ -9,16 +9,16 @@ Kushal(223),Nandeesh(238),Prateek(249),Shreyas(265)
 
 |Questions such as | This questions helps the designers to|
 |--------------------|--------------------------------------|
-|•how will the Bugbot be used|                               |
-|•how much can it cost|                                      |
-|•what does active means|                                     |
-|•what other features are expected| |
-|•what's the maximum weight that a Bugbot can be?| |
-|•what shape and materials can the Bugbot are made of| |
-|•what can be the size of the Bugbot?| |
-|•how should the derive interact with user| |
-|•what result is expected for the user?|  |
-|•what use is expected for users?|  |
+|• how will the Bugbot be used|                               |
+|• how much can it cost|                                      |
+|• what does active means|                                     |
+|• what other features are expected| |
+|• what's the maximum weight that a Bugbot can be?| |
+|• what shape and materials can the Bugbot are made of| |
+|• what can be the size of the Bugbot?| |
+|• how should the derive interact with user| |
+|• what result is expected for the user?|  |
+|• what use is expected for users?|  |
 
 
 Following was the information obtained through basic research and customer interaction
@@ -26,13 +26,20 @@ Following was the information obtained through basic research and customer inter
 
 |Observation and from Lit. Survey|Requirements|
 |--------------------------------|------------|
-|•Based on the weight of other Bugbot and the weight that a user can easily carry| The Bugbot total weight should not exceed 600 gms |
-|•Based on the cost of competing products in the market|	Based on the cost of competing products in the market	Cost of the Bugbot should lie within the range of Rs 3000 to Rs 5000.|
-|•Based on the other Bugbot this Bugbot should contain a small camera|The camera should have good clarity.|
-|•Based on the other BugBot this should have LED light|Light Should give indication.|
-| •Based on the other Bugbot this should have high range of remote control capacity|The range of the device should be at least 10 meters|
+|• Based on the weight of other Bugbot and the weight that a user can easily carry| The Bugbot total weight should not exceed 600 gms |
+|• Based on the cost of competing products in the market|	Based on the cost of competing products in the market	Cost of the Bugbot should lie within the range of Rs 3000 to Rs 5000.|
+|• Based on the other Bugbot this Bugbot should contain a small camera|The camera should have good clarity.|
+|• Based on the other BugBot this should have LED light|Light Should give indication.|
+|• Based on the other Bugbot this should have high range of remote control capacity|The range of the device should be at least 10 meters|
 
 ### 1.1 Prepare a list of design objectives
         • Bugbot must be made safe. 
         • Bugbot should be easy to use. 
         • Bugbot should be easy to carry. 
+
+### 1.2 Prioritize the identified design objectives
+
+  Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+| Goals | | Safety | | Cost efficient | | User friendly | | Score |
+|-------| |--------| |----------------| |---------------| |-------|
+|### saftey | |*** | |   0  | |  1  | |  1  |
