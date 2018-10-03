@@ -26,7 +26,7 @@ Following was the information obtained through basic research and customer inter
 
 |Observation and from Lit. Survey|Requirements|
 |--------------------------------|------------|
-|• Based on the weight of other Bugbot and the weight that a user can easily carry| The Bugbot total weight should not exceed 600 gms |
+|• Based on the weight of other Bugbot and the weight that a user can easily carry| The Bugbot total weight should not exceed 600 grams |
 |• Based on the cost of competing products in the market|	Based on the cost of competing products in the market	Cost of the Bugbot should lie within the range of Rs 3000 to Rs 5000.|
 |• Based on the other Bugbot this Bugbot should contain a small camera|The camera should have good clarity.|
 |• Based on the other BugBot this should have LED light|Light Should give indication.|
@@ -53,5 +53,20 @@ Following was the information obtained through basic research and customer inter
    3. Bugbot should be easy to carry.   
 
 | Problem definition version 1.1
-Design a gesture controlled Bugbot which is portable and user friendly. Cost of the toy should lie within the range of Rs 3000 to Rs 5000.The Bugbot total weight should not exceed 600 gms.|
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+Design a gesture controlled Bugbot which is portable and user friendly. Cost of the toy should lie within the range of Rs 3000 to Rs 5000.The Bugbot total weight should not exceed 600 grams.|
+
+### 1.2 Identify constraints
+       1. Cost of the toy should lie within the range of Rs 3000 to Rs 5000.
+       2. The Bugbot total weight should not exceed 600 grams.
+
+| Problem definition version 1.2
+  "Bugbot must be made safe. It should be easy to use. It should be easy to carry". Cost of the toy should lie within the 
+  range of Rs 3000 to Rs 5000.
+  The Bugbot total weight should not exceed 600 grams.|
+
+### 1.3 Establish functions 
+       1. Bugbot should have camera, of good clarity. 
+       2. The range of Bugbot should be at least 10 meters.
+       3. Light should spread at least up to 1 meters
+|Problem definition version 1.3
+Design a gesture controlled Bugbot which is portable and user friendly.The Bugot has two antina .It can sense the object which are coming front and move other side. The Bugbot will cost around 3000-5000 rupees. The length will  range between 20-30 cm, width 12-20 cm and height 12-16 cm with weight ranging between 500-800 grams .The range of operation should be at least 1 meter with a speed ranging between 500-600 mt/hr.The toy moves on plane surface|
