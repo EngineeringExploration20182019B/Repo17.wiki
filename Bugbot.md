@@ -43,3 +43,4 @@ Following was the information obtained through basic research and customer inter
 
 |Goals | Safety| Cost efficient | User friendly | Score|
 |------|-------|----------------|---------------|------|
+|### saftey|---| 0 | 1| 1 |
