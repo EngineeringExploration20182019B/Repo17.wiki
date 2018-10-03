@@ -52,5 +52,6 @@ Following was the information obtained through basic research and customer inter
    2. Bugbot should be easy to use. 
    3. Bugbot should be easy to carry.   
 
-|### Problem definition version 1.1
+| Problem definition version 1.1
 Design a gesture controlled Bugbot which is portable and user friendly. Cost of the toy should lie within the range of Rs 3000 to Rs 5000.The Bugbot total weight should not exceed 600 gms.|
+|-----------------------------------------------------------------|
