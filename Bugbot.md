@@ -31,3 +31,8 @@ Following was the information obtained through basic research and customer inter
 |Based on the other Bugbot this Bugbot should contain a small camera|The camera should have good clarity.|
 |Based on the other BugBot this should have LED light|Light Should give indication.|
 |Based on the other Bugbot this should have high range of remote control capacity|The range of the device should be at least 10 meters|
+
+### 1.1 Prepare a list of design objectives
+        • Bugbot must be made safe. 
+        • Bugbot should be easy to use. 
+        • Bugbot should be easy to carry. 
