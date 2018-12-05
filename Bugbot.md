@@ -70,3 +70,6 @@ Design a gesture controlled Bugbot which is portable and user friendly. Cost of 
        3. Light should spread at least up to 1 meters
 |Problem definition version 1.3
 Design a gesture controlled Bugbot which is portable and user friendly .It can sense the object which are coming front and move other side. The Bugbot will cost around 6000-8000 rupees. The length will  range between 20-30 cm, width 12-20 cm and height 12-16 cm with weight ranging between 500-800 grams .The range of operation should be at least 1 meter with a speed ranging between 500-600 mt/hr.The toy moves on plane surface|
+
+https://user-images.githubusercontent.com/42775844/49507413-68b8c800-f8a6-11e8-93ed-cce57be4ece7.png
+
