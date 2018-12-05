@@ -71,5 +71,12 @@ Design a gesture controlled Bugbot which is portable and user friendly. Cost of 
 |Problem definition version 1.3
 Design a gesture controlled Bugbot which is portable and user friendly .It can sense the object which are coming front and move other side. The Bugbot will cost around 6000-8000 rupees. The length will  range between 20-30 cm, width 12-20 cm and height 12-16 cm with weight ranging between 500-800 grams .The range of operation should be at least 1 meter with a speed ranging between 500-600 mt/hr.The toy moves on plane surface|
 
-![screenshot 2018-12-05 at 3 53 03 pm](https://user-images.githubusercontent.com/42775844/49507413-68b8c800-f8a6-11e8-93ed-cce57be4ece7.png)
-
+![screenshot 2018-12-05 at 3 53 03 pm](https://user-images.githubusercontent.com/42775844/49507413-68b8c800-f8a6-11e8-93ed-cce57be4ece7.png)![screenshot 2018-12-05 at 3 53 42 pm](https://user-images.githubusercontent.com/42775844/49507677-f98fa380-f8a6-11e8-8aed-b935b01d535e.png)
+![screenshot 2018-12-05 at 3 54 23 pm](https://user-images.githubusercontent.com/42775844/49507678-fac0d080-f8a6-11e8-990f-85284b4a0412.png)
+![screenshot 2018-12-05 at 3 54 48 pm](https://user-images.githubusercontent.com/42775844/49507681-fc8a9400-f8a6-11e8-9a87-34f8de8927f0.png)
+![screenshot 2018-12-05 at 3 55 01 pm](https://user-images.githubusercontent.com/42775844/49507685-feecee00-f8a6-11e8-9f1c-45b56aca01c4.png)
+![screenshot 2018-12-05 at 3 55 16 pm](https://user-images.githubusercontent.com/42775844/49507690-01e7de80-f8a7-11e8-8556-3a80748ee3ad.png)
+![screenshot 2018-12-05 at 3 55 32 pm](https://user-images.githubusercontent.com/42775844/49507693-044a3880-f8a7-11e8-8744-c4a55bfcd97a.png)
+![screenshot 2018-12-05 at 3 55 43 pm](https://user-images.githubusercontent.com/42775844/49507698-0613fc00-f8a7-11e8-9431-eb72c61027cc.png)
+![screenshot 2018-12-05 at 3 55 56 pm](https://user-images.githubusercontent.com/42775844/49507702-08765600-f8a7-11e8-9cc0-e7b73d6ab983.png)
+![screenshot 2018-12-05 at 3 56 09 pm](https://user-images.githubusercontent.com/42775844/49507709-0a401980-f8a7-11e8-8b57-736cded855b7.png)
